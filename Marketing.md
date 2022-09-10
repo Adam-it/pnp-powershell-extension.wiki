@@ -12,7 +12,7 @@ now includes:
 
 🚀 More improvements are on the way
 
-#PnPPowerShell
+💪 #PnPPowerShell
 ---
 
 ## 🐤 Feature tweet
