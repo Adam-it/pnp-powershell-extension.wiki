@@ -10,7 +10,7 @@ The flow builds the vs code extensions and publish it to the vs code marketplace
 Please be aware manual steps are marked with 💪 icon and the automated are marked with 🦾 icon
 1. 💪 pull PnP PowerShell repo to get the latest docs in a separate location
 2. 💪 run .ps1 script to create snippet json (do it in vs code context). 
-`.\createSnippetDefenition.ps1 -PSDocsFolderPath "C:\workspace\pnp-powershell\powershell""`
+`.\createSnippetDefenition.ps1 -PSDocsFolderPath "C:\workspace\pnp-powershell\powershell"`
 3. 💪 run .ps1 script to create samples json (do it in vs code context). 
 `.\createScriptSampleDefenition.ps1 -scriptSampleFolderPath "C:\workspace\script-samples\script-samples"`
 4. 💪 format the snippet and data .json files
