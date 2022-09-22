@@ -8,7 +8,7 @@ https://marketplace.visualstudio.com/items?itemName=adamwojcikit.pnp-powershell-
 
 now includes:
 
-👉 bla bla bla
+👉 bla bla bla (👉 aligned with PnP PowerShell)
 
 🚀 More improvements are on the way
 
