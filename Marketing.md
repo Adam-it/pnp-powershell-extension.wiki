@@ -2,7 +2,7 @@
 
 ---
 
-🆕PnP PowerShell VS Code extension pre-release 0.0.1
+🆕PnP PowerShell VS Code extension release 0.0.1
 
 https://marketplace.visualstudio.com/items?itemName=adamwojcikit.pnp-powershell-extension
 
