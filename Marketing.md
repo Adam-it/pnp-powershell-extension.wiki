@@ -57,7 +57,7 @@ Feedback appreciated 👍
 
 ---
 
-Looking for a sample to kick start your script? Well PnP PowerShell VS Code extension may help that with only one button click 🤩.
+Looking for a sample to kick start your script? Well PnP PowerShell VS Code extension may help you with that with only one button click 🤩.
 
 give it a try 😉
 https://marketplace.visualstudio.com/items?itemName=adamwojcikit.pnp-powershell-extension
@@ -65,6 +65,45 @@ https://marketplace.visualstudio.com/items?itemName=adamwojcikit.pnp-powershell-
 Feedback appreciated 👍
 
 💪 #PnPPowerShell
+
+---
+
+## 🐤 Reminder tweet
+
+---
+
+👉 Writing scripts with #PnPPowerShell? 
+
+👉 Using VS code?
+
+👉 Looking for a tool which will boost your productivity? 
+
+Answer to all your problems 👇🤩
+
+https://marketplace.visualstudio.com/items?itemName=adamwojcikit.pnp-powershell-extension
+
+Feedback appreciated 👍
+
+---
+
+👀 Still scrolling in search of that perfect VS code extension which will help you with scripts that use #PnPPowerShell ? 
+
+Answer to all your problems 👇🤩
+
+https://marketplace.visualstudio.com/items?itemName=adamwojcikit.pnp-powershell-extension
+
+Feedback appreciated 👍
+
+---
+
+➡️⬅️Tired of constant context switching when writing scripts that use #PnPPowerShell ? 
+
+Answer to all your problems 👇🤩
+
+https://marketplace.visualstudio.com/items?itemName=adamwojcikit.pnp-powershell-extension
+
+Feedback appreciated 👍
+
 
 ---
 
